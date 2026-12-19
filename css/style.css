@@ -318,7 +318,8 @@ summary {
 
 .float-center {
   display: block;
-  margin: 0 auto;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .float-left {
@@ -326,7 +327,7 @@ summary {
   margin-right: 1rem;
 }
 
-@media screen and (max-width: 850px) {
+@media screen and (max-width: 1700px) {
   .hideOnMobile {
     display: none;
   }
@@ -344,10 +345,18 @@ summary {
     font-size: 1rem;
   }
   p {
-    font-size: 14px;
+    font-size: 16px;
   }
   ul {
-    font-size: 14px;
+    font-size: 16px;
+  }
+  .container {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+  }
+  .container .box {
+    width: 100%;
   }
   .box {
     font-size: 12px;
@@ -355,31 +364,133 @@ summary {
     flex: 1;
   }
   .box p {
+    font-size: 16px;
+  }
+  .box ul {
+    font-size: 16px;
+  }
+  th {
+    font-size: 16px;
+  }
+  td {
+    font-size: 16px;
+  }
+  .warning-box {
+    font-size: 16px;
+  }
+  .w-25 {
+    width: 100%;
+  }
+
+  .w-30 {
+    width: 100%;
+  }
+
+  .w-33 {
+    width: 100%;
+  }
+
+  .w-35 {
+    width: 100%;
+  }
+
+  .w-40 {
+    width: 100%;
+  }
+
+  .w-45 {
+    width: 100%;
+  }
+
+  .w-50 {
+    width: 100%;
+  }
+
+  .w-55 {
+    width: 100%;
+  }
+
+  .w-60 {
+    width: 100%;
+  }
+
+  .w-65 {
+    width: 100%;
+  }
+
+  .w-70 {
+    width: 100%;
+  }
+
+  .w-75 {
+    width: 100%;
+  }
+
+  .w-80 {
+    width: 100%;
+  }
+
+  .w-85 {
+    width: 100%;
+  }
+
+  .w-90 {
+    width: 100%;
+  }
+
+  .w-100 {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+  h2 {
+    font-size: 1rem;
+  }
+  h3 {
+    font-size: 0.8rem;
+  }
+  p {
+    font-size: 12px;
+  }
+  ul {
+    font-size: 12px;
+  }
+  .box p {
     font-size: 12px;
   }
   .box ul {
     font-size: 12px;
   }
-  .profile-image {
-    float: none;
-    width: 100%;
-    display: block;
+  img {
+    max-width: auto;
     height: auto;
-    flex-direction: column;
     flex-shrink: 0;
   }
-  .container {
-    max-width: 100%;
-    display: block;
-    flex-direction: column;
-    align-items: center;
-    margin: 0 auto;
-    padding: 0 2rem;
-  }
   th {
-    font-size: 12px;
+    font-size: 11px;
   }
   td {
-    font-size: 12px;
+    font-size: 11px;
+  }
+  .season-navigation {
+    width: 100%;
+    margin: auto;
+  }
+}
+
+@media screen and (max-width: 450px) {
+  img {
+    width: 100px;
+    height: 100px;
+    margin-left: 0 auto;
+    margin-right: 0 auto;
+    display: inline-block;
+    flex-direction: column;
+    align-items: center;
+    flex-shrink: 0;
   }
 }

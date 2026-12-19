@@ -484,8 +484,8 @@ summary {
 
 @media screen and (max-width: 450px) {
   img .realignment-plan {
-    width: 300px;
-    height: 300px;
+    width: 75%;
+    height: 75%;
     margin-left: 0 auto;
     margin-right: 0 auto;
     display: inline-block;
